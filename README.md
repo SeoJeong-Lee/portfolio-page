@@ -1,10 +1,2 @@
-## Getting started
-```
-npm install
-```
-```
-npm run dev
-```
-```
-npm run build
-```
+## Getting portfolio
+https://seojeong-lee.github.io/portfolio-page/
